@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=SnakeHead
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ SnakeHead\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=c
+comment1.target=SnakeHead(Counter)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ checkKeys()
+comment4.params=
+comment4.target=void\ eatApple()
+comment5.params=
+comment5.target=void\ ouch()
+numComments=6
